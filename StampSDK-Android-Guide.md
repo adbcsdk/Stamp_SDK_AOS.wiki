@@ -38,9 +38,13 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 - Context context
 - String mKey (발급받은 mKey)
 - String mcKey (발급받은 mcKey)
-- String userId (매체에서 가입한 사용자의 ID)</pre>
+- String userId (매체에서 가입한 사용자의 ID)
+- InitListener StampSDK.InitListener (초기화 결과 callback)</pre>
 
-<pre>StampSDK.init(context, "mKey", "mcKey", "userID");</pre>
+<pre>StampSDK.init(context, "mKey", "mcKey", "userID", new StampSDK.InitListener {
+    @Override
+    public void onReuslt(boolean result, String msg) {}
+});</pre>
 
 ### Stamp 실행
 
