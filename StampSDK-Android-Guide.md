@@ -1,4 +1,4 @@
-### 최신버전은 1.0.1 입니다.
+### 최신버전은 1.0.2 입니다.
 
 # 지원 환경
 - Gradle Plugin 4.1.3 이상
@@ -20,7 +20,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 
 (Module script)
 <pre><code>dependencies {
-    implementation 'com.adbc.stampsdk:stamp_sdk:1.0.1'
+    implementation 'com.adbc.stampsdk:stamp_sdk:1.0.2'
 }</code></pre>
 
 # Proguard 설정
