@@ -20,7 +20,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 
 (Module script)
 <pre><code>dependencies {
-    implementation 'com.adbc.stampsdk:stamp_sdk:1.0.2'
+    implementation 'com.adbc.stampsdk:stamp_sdk:1.0.6'
 }</code></pre>
 
 # Proguard 설정
